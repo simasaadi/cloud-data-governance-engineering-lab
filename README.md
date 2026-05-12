@@ -1,5 +1,6 @@
 # Cloud Data Governance Engineering Lab
 
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Open_App-FF4B4B?logo=streamlit&logoColor=white)](https://cloud-data-governance-engineering-lab.streamlit.app/)
 [![Build Governance Lab](https://github.com/simasaadi/cloud-data-governance-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/simasaadi/cloud-data-governance-engineering-lab/actions/workflows/ci.yml)
 [![Dashboard Code](https://img.shields.io/badge/Streamlit-Dashboard_Code-FF4B4B?logo=streamlit&logoColor=white)](app/streamlit_app.py)
 [![Audit Evidence](https://img.shields.io/badge/Audit-Evidence-blue)](reports/evidence/pipeline_audit_evidence.md)

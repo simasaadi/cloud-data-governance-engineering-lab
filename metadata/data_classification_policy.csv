@@ -1,0 +1,5 @@
+classification,definition,example,access_rule,minimum_control
+Public,Approved for public release.,Published open data summary,Open access,Source and version must be documented
+Internal,Business information for internal use.,Aggregated governance risk summary,Employees with business need,Business owner approval
+Confidential,"Information that may contain personal, operational, or business-sensitive data.",Customer and account records,Role-based access with owner approval,Steward review and access logging
+Restricted,Highly sensitive data requiring strict access control.,Customer 360 or transaction-level records,Minimum necessary access only,"Owner approval, steward review, audit trail, periodic recertification"

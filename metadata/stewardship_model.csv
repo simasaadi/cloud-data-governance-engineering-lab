@@ -1,0 +1,5 @@
+business_domain,data_owner,data_steward,technical_custodian,escalation_path
+Customer,"Director, Customer Operations",Customer Data Steward,Data Platform Team,"Customer Data Steward > Director, Customer Operations > Chief Data Office"
+Account,"Director, Product Operations",Account Data Steward,Data Platform Team,"Account Data Steward > Director, Product Operations > Chief Data Office"
+Transaction,"Director, Financial Operations",Transaction Data Steward,Data Platform Team,"Transaction Data Steward > Director, Financial Operations > Chief Data Office"
+Governance Risk,Chief Data Office,Governance Reporting Steward,Data Platform Team,Governance Reporting Steward > Chief Data Officer

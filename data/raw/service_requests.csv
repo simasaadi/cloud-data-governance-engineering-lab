@@ -1,0 +1,351 @@
+request_id,customer_id,request_type,request_status,priority,created_date,assigned_steward_group,contains_sensitive_data
+REQ-00001,CUST-00291,ConsentUpdate,Resolved,Critical,2025-04-21,Customer Data Stewardship,Y
+REQ-00002,CUST-00219,ConsentUpdate,Closed,Medium,2025-02-10,Finance Data Stewardship,Y
+REQ-00003,CUST-00225,ConsentUpdate,Resolved,Low,2025-08-24,Privacy Office,N
+REQ-00004,CUST-00333,ServiceIssue,Resolved,Medium,2025-04-17,Privacy Office,Y
+REQ-00005,CUST-00060,ServiceIssue,Open,Critical,2025-06-18,Privacy Office,Y
+REQ-00006,CUST-00016,ServiceIssue,Resolved,High,2025-04-04,Finance Data Stewardship,Y
+REQ-00007,CUST-00075,AccessChange,InProgress,Low,2025-06-30,Customer Data Stewardship,N
+REQ-00008,CUST-00249,ConsentUpdate,InProgress,High,2025-10-16,Operations,N
+REQ-00009,CUST-00246,AccessChange,Closed,Low,2025-03-13,Operations,N
+REQ-00010,CUST-00203,Complaint,InProgress,Critical,2025-09-12,Operations,N
+REQ-00011,CUST-00294,ConsentUpdate,Resolved,High,2025-02-15,Operations,Y
+REQ-00012,CUST-00198,Complaint,Resolved,Low,2025-05-12,Privacy Office,Y
+REQ-00013,CUST-00012,ConsentUpdate,,High,2025-04-23,Operations,Y
+REQ-00014,CUST-00020,ServiceIssue,Closed,High,2025-10-17,Operations,Y
+REQ-00015,CUST-00493,ConsentUpdate,Resolved,Low,2025-10-17,Privacy Office,Y
+REQ-00016,CUST-00292,ConsentUpdate,InProgress,Medium,2025-01-26,Privacy Office,N
+REQ-00017,CUST-00369,AccessChange,InProgress,High,2025-02-26,Finance Data Stewardship,Y
+REQ-00018,CUST-00237,ConsentUpdate,Resolved,Critical,2025-06-03,Finance Data Stewardship,Y
+REQ-00019,CUST-00437,Complaint,Resolved,High,2025-07-21,Privacy Office,N
+REQ-00020,CUST-00212,ConsentUpdate,InProgress,High,2025-05-15,Privacy Office,Y
+REQ-00021,CUST-00158,Complaint,Closed,High,2025-03-04,Operations,Y
+REQ-00022,CUST-00386,ServiceIssue,InProgress,High,2025-05-22,Operations,N
+REQ-00023,CUST-00116,ServiceIssue,Closed,Critical,2025-05-16,Customer Data Stewardship,Y
+REQ-00024,CUST-00075,DataCorrection,Open,High,2025-09-14,Operations,Y
+REQ-00025,CUST-00310,ConsentUpdate,Closed,Medium,2025-10-22,Privacy Office,Y
+REQ-00026,CUST-00128,DataCorrection,Open,Low,2025-10-20,Operations,Y
+REQ-00027,CUST-00032,DataCorrection,Open,Critical,2025-01-23,Operations,N
+REQ-00028,CUST-00155,ServiceIssue,InProgress,High,2025-07-31,Privacy Office,N
+REQ-00029,CUST-00242,ServiceIssue,Open,Medium,2025-01-20,Finance Data Stewardship,Y
+REQ-00030,CUST-00022,Complaint,InProgress,Critical,2025-06-05,Operations,Y
+REQ-00031,CUST-00076,ServiceIssue,InProgress,Low,2025-01-15,Finance Data Stewardship,N
+REQ-00032,CUST-00055,DataCorrection,Closed,Medium,2025-08-25,Privacy Office,N
+REQ-00033,CUST-00443,Complaint,Resolved,Critical,2025-04-08,Privacy Office,N
+REQ-00034,CUST-00322,ConsentUpdate,Escalated,Critical,2025-02-10,Finance Data Stewardship,Y
+REQ-00035,CUST-00134,Complaint,Resolved,Medium,2025-05-13,Privacy Office,N
+REQ-00036,CUST-00199,DataCorrection,Open,Urgent,2025-10-05,Privacy Office,Y
+REQ-00037,CUST-00454,DataCorrection,InProgress,Medium,2025-04-08,Operations,Y
+REQ-00038,CUST-00478,DataCorrection,Open,Medium,2025-04-10,Privacy Office,N
+REQ-00039,CUST-00150,DataCorrection,InProgress,Medium,2025-02-25,Customer Data Stewardship,N
+REQ-00040,CUST-00119,ConsentUpdate,Closed,Critical,2025-09-16,Operations,Y
+REQ-00041,CUST-00017,ServiceIssue,Closed,High,2025-03-14,Privacy Office,N
+REQ-00042,CUST-00386,ServiceIssue,Escalated,Medium,2025-02-15,Operations,N
+REQ-00043,CUST-00456,Complaint,Open,High,2025-04-07,Customer Data Stewardship,N
+REQ-00044,CUST-00107,Complaint,Open,Medium,2025-10-02,Privacy Office,Y
+REQ-00045,CUST-00084,DataCorrection,Closed,High,2025-08-05,Operations,N
+REQ-00046,CUST-00093,ConsentUpdate,Closed,Medium,2025-04-12,Finance Data Stewardship,Y
+REQ-00047,CUST-00267,DataCorrection,Resolved,Medium,2025-01-05,Finance Data Stewardship,Y
+REQ-00048,CUST-00069,Complaint,Resolved,Low,2025-04-21,Finance Data Stewardship,Y
+REQ-00049,CUST-00118,AccessChange,InProgress,High,2025-07-29,Operations,N
+REQ-00050,CUST-00035,AccessChange,Resolved,Critical,2025-08-22,Privacy Office,Y
+REQ-00051,CUST-00225,ConsentUpdate,Open,Critical,2025-06-27,Privacy Office,Y
+REQ-00052,CUST-00461,AccessChange,InProgress,High,2025-04-18,Customer Data Stewardship,Y
+REQ-00053,CUST-00483,DataCorrection,Closed,High,2025-09-07,Finance Data Stewardship,Y
+REQ-00054,CUST-00015,DataCorrection,InProgress,Medium,2025-01-24,Finance Data Stewardship,N
+REQ-00055,CUST-00235,AccessChange,Closed,Low,2025-02-16,Operations,Y
+REQ-00056,CUST-00491,DataCorrection,Resolved,Medium,2025-05-30,Customer Data Stewardship,N
+REQ-00057,CUST-00030,ConsentUpdate,Closed,Critical,2025-05-13,Operations,Y
+REQ-00058,CUST-00426,ConsentUpdate,Resolved,Critical,2025-06-14,Privacy Office,N
+REQ-00059,CUST-00055,ServiceIssue,Closed,Medium,2025-05-16,Customer Data Stewardship,N
+REQ-00060,CUST-00185,ServiceIssue,InProgress,Critical,2025-03-20,Operations,Y
+REQ-00061,CUST-88888,ServiceIssue,Closed,Low,2025-04-03,Finance Data Stewardship,N
+REQ-00062,CUST-00307,AccessChange,Closed,High,2025-07-17,Operations,N
+REQ-00063,CUST-00365,Complaint,Closed,Medium,2025-05-07,Operations,Y
+REQ-00064,CUST-00322,DataCorrection,Resolved,Low,2025-04-06,Customer Data Stewardship,Y
+REQ-00065,CUST-00044,AccessChange,Escalated,Low,2025-09-29,Operations,Y
+REQ-00066,CUST-00121,Complaint,Escalated,Critical,2025-01-26,Customer Data Stewardship,N
+REQ-00067,CUST-00438,AccessChange,Closed,Critical,2025-05-30,Customer Data Stewardship,Y
+REQ-00068,CUST-00307,DataCorrection,Resolved,High,2025-07-01,Finance Data Stewardship,N
+REQ-00069,CUST-00377,AccessChange,Resolved,Medium,2025-03-31,Finance Data Stewardship,N
+REQ-00070,CUST-00485,ConsentUpdate,Closed,Medium,2025-04-23,Operations,Y
+REQ-00071,CUST-00084,AccessChange,Resolved,High,2025-03-18,Finance Data Stewardship,Y
+REQ-00072,CUST-00193,DataCorrection,Resolved,High,2025-05-14,Operations,Y
+REQ-00073,CUST-00466,DataCorrection,Closed,Low,2025-10-04,Finance Data Stewardship,Y
+REQ-00074,CUST-00500,Complaint,InProgress,Critical,2025-01-10,Privacy Office,N
+REQ-00075,CUST-00261,ServiceIssue,Resolved,High,2025-01-07,Privacy Office,N
+REQ-00076,CUST-00011,DataCorrection,Open,High,2025-07-13,Privacy Office,Y
+REQ-00077,CUST-00314,Complaint,InProgress,Critical,2025-09-12,Privacy Office,Y
+REQ-00078,CUST-00204,ConsentUpdate,Resolved,Medium,2025-03-23,Privacy Office,N
+REQ-00079,CUST-00120,Complaint,InProgress,Critical,2025-08-31,Privacy Office,Y
+REQ-00080,CUST-00082,Complaint,Resolved,Low,2025-08-03,Customer Data Stewardship,N
+REQ-00081,CUST-00179,ServiceIssue,Open,Medium,2025-01-15,Privacy Office,Y
+REQ-00082,CUST-00078,ServiceIssue,InProgress,Low,2025-06-15,Operations,Y
+REQ-00083,CUST-00022,DataCorrection,Resolved,High,2025-10-25,Operations,Y
+REQ-00084,CUST-00224,DataCorrection,Resolved,Medium,2025-07-29,Finance Data Stewardship,N
+REQ-00085,CUST-00341,DataCorrection,Open,Critical,2025-02-08,Privacy Office,N
+REQ-00086,CUST-00320,ServiceIssue,Open,High,2025-02-19,Finance Data Stewardship,Y
+REQ-00087,CUST-00371,AccessChange,InProgress,Low,2025-01-23,Privacy Office,Y
+REQ-00088,CUST-00361,DataCorrection,Open,Low,2025-04-01,Finance Data Stewardship,Y
+REQ-00089,CUST-00487,DataCorrection,Closed,High,2025-06-01,Customer Data Stewardship,N
+REQ-00090,CUST-00276,DataCorrection,Closed,Critical,2025-10-02,Operations,N
+REQ-00091,CUST-00153,AccessChange,Open,Low,2025-09-29,Privacy Office,N
+REQ-00092,CUST-00285,ServiceIssue,Open,High,2025-06-06,Finance Data Stewardship,Y
+REQ-00093,CUST-00022,ConsentUpdate,InProgress,Critical,2025-08-15,Operations,Y
+REQ-00094,CUST-00426,Complaint,Resolved,Critical,2025-07-25,Privacy Office,N
+REQ-00095,CUST-00384,Complaint,Closed,Low,2025-08-11,Finance Data Stewardship,Y
+REQ-00096,CUST-00152,DataCorrection,Open,Medium,2025-08-12,Finance Data Stewardship,Y
+REQ-00097,CUST-00039,DataCorrection,InProgress,High,2025-02-02,Customer Data Stewardship,N
+REQ-00098,CUST-00084,ServiceIssue,InProgress,Medium,2025-02-27,Privacy Office,N
+REQ-00099,CUST-00481,ServiceIssue,Closed,Low,2025-02-16,Operations,N
+REQ-00100,CUST-00079,ConsentUpdate,Resolved,High,2025-10-22,Customer Data Stewardship,Y
+REQ-00101,CUST-00264,DataCorrection,Open,Low,2025-01-30,Finance Data Stewardship,N
+REQ-00102,CUST-00217,ConsentUpdate,Open,Medium,2025-01-02,Customer Data Stewardship,Y
+REQ-00103,CUST-00179,DataCorrection,Closed,High,2025-04-10,Operations,Y
+REQ-00104,CUST-00447,AccessChange,Open,Low,2025-06-17,Finance Data Stewardship,N
+REQ-00105,CUST-00126,ServiceIssue,Closed,Low,2025-07-01,Finance Data Stewardship,N
+REQ-00106,CUST-00432,ServiceIssue,InProgress,Low,2025-01-31,Operations,N
+REQ-00107,CUST-00274,ConsentUpdate,InProgress,Critical,2025-08-12,Finance Data Stewardship,Y
+REQ-00108,CUST-00091,ServiceIssue,Escalated,Medium,2025-09-14,Operations,Y
+REQ-00109,CUST-00110,ConsentUpdate,Resolved,Low,2025-09-16,Privacy Office,Y
+REQ-00110,CUST-00453,ServiceIssue,Closed,Critical,2025-04-01,Operations,N
+REQ-00111,CUST-00054,DataCorrection,Resolved,High,2025-02-25,Customer Data Stewardship,Y
+REQ-00112,CUST-00098,DataCorrection,Resolved,Medium,2025-04-13,Finance Data Stewardship,Y
+REQ-00113,CUST-00051,ServiceIssue,Closed,Medium,2025-06-28,Finance Data Stewardship,N
+REQ-00114,CUST-00378,ServiceIssue,Closed,Low,2025-09-28,Operations,N
+REQ-00115,CUST-00363,AccessChange,Resolved,Critical,2025-09-10,Operations,Y
+REQ-00116,CUST-00334,AccessChange,Resolved,High,2025-10-25,Finance Data Stewardship,Y
+REQ-00117,CUST-00326,ServiceIssue,Resolved,High,2025-05-07,Customer Data Stewardship,Y
+REQ-00118,CUST-00240,ServiceIssue,Resolved,Critical,2025-03-01,Operations,Y
+REQ-00119,CUST-00181,ServiceIssue,Resolved,Medium,2025-10-05,Privacy Office,N
+REQ-00120,CUST-00339,ConsentUpdate,InProgress,Low,2025-03-19,Operations,N
+REQ-00121,CUST-00189,ConsentUpdate,Resolved,Medium,2025-07-01,Customer Data Stewardship,Y
+REQ-00122,CUST-00166,ConsentUpdate,InProgress,Medium,2025-06-25,Privacy Office,Y
+REQ-00123,CUST-00309,Complaint,Resolved,Low,2025-08-16,Privacy Office,Y
+REQ-00124,CUST-00297,ServiceIssue,Open,High,2025-09-01,Finance Data Stewardship,N
+REQ-00125,CUST-00217,ServiceIssue,Escalated,High,2025-02-02,Operations,N
+REQ-00126,CUST-00249,AccessChange,Resolved,Critical,2025-06-07,Operations,N
+REQ-00127,CUST-00287,Complaint,Resolved,High,2025-07-27,Privacy Office,Y
+REQ-00128,CUST-00489,ServiceIssue,InProgress,High,2025-02-27,Operations,N
+REQ-00129,CUST-00125,Complaint,Closed,High,2025-04-16,Operations,Y
+REQ-00130,CUST-00195,Complaint,Closed,Low,2025-05-16,Privacy Office,N
+REQ-00131,CUST-00006,ServiceIssue,InProgress,Critical,2025-01-06,Privacy Office,Y
+REQ-00132,CUST-00061,AccessChange,InProgress,Medium,2025-08-23,Customer Data Stewardship,N
+REQ-00133,CUST-00205,Complaint,Resolved,Low,2025-01-10,Finance Data Stewardship,N
+REQ-00134,CUST-00274,Complaint,Resolved,Low,2025-04-24,Customer Data Stewardship,Y
+REQ-00135,CUST-00448,AccessChange,InProgress,High,2025-10-04,Finance Data Stewardship,N
+REQ-00136,CUST-00135,AccessChange,Resolved,Critical,2025-05-02,Customer Data Stewardship,Y
+REQ-00137,CUST-00474,ConsentUpdate,Closed,Low,2025-01-25,Customer Data Stewardship,Y
+REQ-00138,CUST-00024,Complaint,Closed,Critical,2025-02-22,Privacy Office,Y
+REQ-00139,CUST-00009,Complaint,Resolved,Low,2025-10-13,Privacy Office,Y
+REQ-00140,CUST-00423,ConsentUpdate,Escalated,High,2025-08-10,Operations,Y
+REQ-00141,CUST-00258,ConsentUpdate,Closed,Low,2025-03-02,Operations,Y
+REQ-00142,CUST-00213,AccessChange,Open,Medium,2025-08-07,Privacy Office,Y
+REQ-00143,CUST-00025,DataCorrection,InProgress,High,2025-06-05,Privacy Office,Y
+REQ-00144,CUST-00308,ServiceIssue,Closed,Critical,2025-09-05,Privacy Office,N
+REQ-00145,CUST-00489,ConsentUpdate,Resolved,Critical,2025-07-11,Finance Data Stewardship,N
+REQ-00146,CUST-00482,AccessChange,Resolved,Medium,2025-03-01,Privacy Office,N
+REQ-00147,CUST-00313,ServiceIssue,Resolved,Critical,2025-03-12,Privacy Office,N
+REQ-00148,CUST-00394,DataCorrection,InProgress,Medium,2025-03-05,Customer Data Stewardship,N
+REQ-00149,CUST-00121,DataCorrection,Closed,High,2025-08-14,Customer Data Stewardship,N
+REQ-00150,CUST-00256,Complaint,Resolved,Critical,2025-06-05,Privacy Office,N
+REQ-00151,CUST-00191,ServiceIssue,InProgress,Critical,2025-06-17,Finance Data Stewardship,Y
+REQ-00152,CUST-00435,DataCorrection,Resolved,High,2025-01-04,Operations,Y
+REQ-00153,CUST-00497,DataCorrection,InProgress,High,2025-04-22,Customer Data Stewardship,Y
+REQ-00154,CUST-00360,ServiceIssue,Open,Medium,2025-07-21,Finance Data Stewardship,Y
+REQ-00155,CUST-00485,AccessChange,Closed,Low,2025-08-30,Finance Data Stewardship,Y
+REQ-00156,CUST-00325,ConsentUpdate,Resolved,Critical,2025-05-19,Finance Data Stewardship,N
+REQ-00157,CUST-00285,Complaint,Closed,High,2025-10-11,Privacy Office,Y
+REQ-00158,CUST-00093,ServiceIssue,Resolved,Medium,2025-06-27,Finance Data Stewardship,N
+REQ-00159,CUST-00052,ConsentUpdate,Open,High,2025-09-08,Privacy Office,Y
+REQ-00160,CUST-00230,AccessChange,Open,Low,2025-09-28,Customer Data Stewardship,N
+REQ-00161,CUST-00158,ServiceIssue,Open,Critical,2025-08-21,Privacy Office,N
+REQ-00162,CUST-00242,DataCorrection,Closed,Medium,2025-07-02,Finance Data Stewardship,N
+REQ-00163,CUST-00225,ServiceIssue,Closed,High,2025-02-27,Operations,Y
+REQ-00164,CUST-00183,ServiceIssue,InProgress,Critical,2025-04-13,Privacy Office,N
+REQ-00165,CUST-00434,ServiceIssue,InProgress,High,2025-04-29,Operations,Y
+REQ-00166,CUST-00114,DataCorrection,Open,Medium,2025-08-04,Customer Data Stewardship,Y
+REQ-00167,CUST-00353,DataCorrection,InProgress,Medium,2025-08-07,Customer Data Stewardship,N
+REQ-00168,CUST-00260,ServiceIssue,Closed,Low,2025-06-30,Finance Data Stewardship,N
+REQ-00169,CUST-00279,ConsentUpdate,InProgress,High,2025-10-12,Operations,Y
+REQ-00170,CUST-00162,AccessChange,InProgress,Low,2025-08-16,Privacy Office,N
+REQ-00171,CUST-00168,DataCorrection,Closed,Medium,2025-09-05,Customer Data Stewardship,Y
+REQ-00172,CUST-00263,ServiceIssue,Closed,High,2025-08-06,Operations,Y
+REQ-00173,CUST-00150,Complaint,Closed,Critical,2025-02-14,Operations,N
+REQ-00174,CUST-00381,ConsentUpdate,Closed,Critical,2025-02-03,Privacy Office,Y
+REQ-00175,CUST-00108,ConsentUpdate,Open,High,2025-07-12,Operations,N
+REQ-00176,CUST-00498,Complaint,Open,Low,2025-01-19,Customer Data Stewardship,Y
+REQ-00177,CUST-00273,ServiceIssue,Resolved,Critical,2025-04-27,Customer Data Stewardship,Y
+REQ-00178,CUST-00427,Complaint,InProgress,Low,2025-10-04,Operations,N
+REQ-00179,CUST-00464,Complaint,InProgress,High,2025-07-19,Privacy Office,N
+REQ-00180,CUST-00318,ServiceIssue,Closed,High,2025-08-13,Finance Data Stewardship,N
+REQ-00181,CUST-00422,ConsentUpdate,InProgress,High,2025-09-24,Finance Data Stewardship,Y
+REQ-00182,CUST-00432,ServiceIssue,Open,Medium,2025-02-06,Operations,N
+REQ-00183,CUST-00375,ServiceIssue,Resolved,Low,2025-03-12,Privacy Office,Y
+REQ-00184,CUST-00328,ServiceIssue,Closed,Critical,2025-02-11,Operations,Y
+REQ-00185,CUST-00475,Complaint,Closed,High,2025-05-15,Privacy Office,Y
+REQ-00186,CUST-00405,Complaint,Closed,Medium,2025-08-06,Operations,Y
+REQ-00187,CUST-00268,ConsentUpdate,Escalated,Low,2025-02-12,Finance Data Stewardship,Y
+REQ-00188,CUST-00327,AccessChange,InProgress,High,2025-08-11,Customer Data Stewardship,Y
+REQ-00189,CUST-00296,DataCorrection,Resolved,Critical,2025-10-03,Customer Data Stewardship,N
+REQ-00190,CUST-00484,Complaint,Resolved,Low,2025-10-21,Finance Data Stewardship,Y
+REQ-00191,CUST-00228,ConsentUpdate,Resolved,High,2025-06-11,Finance Data Stewardship,N
+REQ-00192,CUST-00474,ConsentUpdate,Resolved,Medium,2025-07-11,Customer Data Stewardship,N
+REQ-00193,CUST-00382,ServiceIssue,Resolved,Low,2025-08-26,Customer Data Stewardship,N
+REQ-00194,CUST-00100,DataCorrection,Resolved,Low,2025-03-04,Customer Data Stewardship,Y
+REQ-00195,CUST-00404,ServiceIssue,Open,Medium,2025-09-30,Finance Data Stewardship,N
+REQ-00196,CUST-00158,DataCorrection,Resolved,High,2025-06-28,Customer Data Stewardship,Y
+REQ-00197,CUST-00371,ConsentUpdate,Open,Low,2025-09-29,Privacy Office,Y
+REQ-00198,CUST-00439,ServiceIssue,Closed,Low,2025-05-26,Privacy Office,Y
+REQ-00199,CUST-00451,DataCorrection,InProgress,Critical,2025-04-16,Operations,Y
+REQ-00200,CUST-00464,Complaint,Closed,Critical,2025-04-16,Operations,N
+REQ-00201,CUST-00072,ConsentUpdate,Open,High,2025-09-18,Operations,Y
+REQ-00202,CUST-00108,Complaint,InProgress,Low,2025-01-04,Privacy Office,N
+REQ-00203,CUST-00500,ConsentUpdate,Open,High,2025-08-19,Finance Data Stewardship,Y
+REQ-00204,CUST-00334,Complaint,Closed,Critical,2025-05-03,Operations,Y
+REQ-00205,CUST-00183,Complaint,Closed,Low,2025-02-21,Operations,N
+REQ-00206,CUST-00127,ConsentUpdate,Escalated,Low,2025-03-10,Finance Data Stewardship,N
+REQ-00207,CUST-00249,DataCorrection,Resolved,Medium,2025-10-06,Operations,N
+REQ-00208,CUST-00210,AccessChange,InProgress,Medium,2025-06-01,Finance Data Stewardship,Y
+REQ-00209,CUST-00194,Complaint,InProgress,Critical,2025-02-09,Customer Data Stewardship,Y
+REQ-00210,CUST-00320,ConsentUpdate,Escalated,High,2025-04-15,Privacy Office,N
+REQ-00211,CUST-00210,Complaint,Open,High,2025-03-05,Customer Data Stewardship,Y
+REQ-00212,CUST-00343,ServiceIssue,Resolved,Medium,2025-09-09,Finance Data Stewardship,Y
+REQ-00213,CUST-00136,DataCorrection,Resolved,Medium,2025-08-05,Finance Data Stewardship,Y
+REQ-00214,CUST-00135,Complaint,Resolved,Critical,2025-03-01,Finance Data Stewardship,N
+REQ-00215,CUST-00407,DataCorrection,Closed,Critical,2025-10-22,Customer Data Stewardship,N
+REQ-00216,CUST-00254,ConsentUpdate,InProgress,Low,2025-10-19,Finance Data Stewardship,Y
+REQ-00217,CUST-00259,ServiceIssue,Closed,High,2025-09-18,Operations,N
+REQ-00218,CUST-00447,Complaint,Closed,High,2025-02-27,Finance Data Stewardship,N
+REQ-00219,CUST-00276,ConsentUpdate,Open,Critical,2025-03-05,Operations,N
+REQ-00220,CUST-00455,DataCorrection,Open,Critical,2025-10-11,Customer Data Stewardship,Y
+REQ-00221,CUST-00388,ConsentUpdate,Closed,High,2025-01-18,Finance Data Stewardship,N
+REQ-00222,CUST-00485,DataCorrection,Resolved,Low,2025-09-17,Operations,Y
+REQ-00223,CUST-00281,ConsentUpdate,Resolved,High,2025-09-20,Finance Data Stewardship,Y
+REQ-00224,CUST-00110,ConsentUpdate,InProgress,Critical,2025-08-19,Customer Data Stewardship,N
+REQ-00225,CUST-00049,DataCorrection,Closed,Low,2025-02-27,Privacy Office,Y
+REQ-00226,CUST-00263,ConsentUpdate,Escalated,Medium,2025-10-07,Finance Data Stewardship,N
+REQ-00227,CUST-00069,Complaint,InProgress,Medium,2025-01-21,Privacy Office,Y
+REQ-00228,CUST-00336,DataCorrection,Closed,Medium,2025-02-13,Customer Data Stewardship,N
+REQ-00229,CUST-00231,ConsentUpdate,Open,High,2025-05-24,Customer Data Stewardship,Y
+REQ-00230,CUST-00029,ConsentUpdate,Resolved,High,2025-02-21,Finance Data Stewardship,Y
+REQ-00231,CUST-00139,Complaint,Escalated,Medium,2025-10-10,Customer Data Stewardship,Y
+REQ-00232,CUST-00319,ConsentUpdate,Closed,High,2025-02-20,Finance Data Stewardship,Y
+REQ-00233,CUST-00385,Complaint,Resolved,Critical,2025-01-15,Operations,Y
+REQ-00234,CUST-00382,ConsentUpdate,Escalated,Critical,2025-04-15,Finance Data Stewardship,Y
+REQ-00235,CUST-00192,AccessChange,Escalated,High,2025-03-15,Finance Data Stewardship,N
+REQ-00236,CUST-00008,Complaint,Closed,Medium,2025-03-30,Operations,Y
+REQ-00237,CUST-00056,ServiceIssue,Closed,Low,2025-01-19,Finance Data Stewardship,N
+REQ-00238,CUST-00196,ServiceIssue,Resolved,Critical,2025-04-21,Customer Data Stewardship,N
+REQ-00239,CUST-00007,DataCorrection,Resolved,Critical,2025-03-28,Customer Data Stewardship,Y
+REQ-00240,CUST-00399,AccessChange,Open,High,2025-05-02,Operations,N
+REQ-00241,CUST-00370,DataCorrection,Open,High,2025-04-11,Operations,Y
+REQ-00242,CUST-00006,Complaint,Resolved,High,2025-01-16,Customer Data Stewardship,Y
+REQ-00243,CUST-00254,DataCorrection,Open,Low,2025-01-14,Operations,Y
+REQ-00244,CUST-00316,ConsentUpdate,Open,Low,2025-08-20,Finance Data Stewardship,Y
+REQ-00245,CUST-00048,AccessChange,InProgress,Critical,2025-10-17,Customer Data Stewardship,N
+REQ-00246,CUST-00453,AccessChange,Resolved,Critical,2025-03-14,Finance Data Stewardship,Y
+REQ-00247,CUST-00013,Complaint,InProgress,High,2025-07-28,Customer Data Stewardship,N
+REQ-00248,CUST-00057,ServiceIssue,InProgress,Low,2025-08-31,Customer Data Stewardship,N
+REQ-00249,CUST-00132,Complaint,InProgress,Low,2025-03-16,Finance Data Stewardship,N
+REQ-00250,CUST-00151,DataCorrection,InProgress,Medium,2025-02-17,Operations,Y
+REQ-00251,CUST-00074,Complaint,InProgress,High,2025-02-12,Finance Data Stewardship,Y
+REQ-00252,CUST-00299,Complaint,InProgress,Critical,2025-08-31,Finance Data Stewardship,N
+REQ-00253,CUST-00316,AccessChange,InProgress,Medium,2025-08-04,Privacy Office,N
+REQ-00254,CUST-00049,DataCorrection,Closed,Critical,2025-07-29,Customer Data Stewardship,N
+REQ-00255,CUST-00309,Complaint,Closed,Low,2025-03-10,Privacy Office,N
+REQ-00256,CUST-00424,Complaint,Resolved,High,2025-02-27,Operations,Y
+REQ-00257,CUST-00068,AccessChange,Open,Low,2025-06-13,Customer Data Stewardship,Y
+REQ-00258,CUST-00413,ConsentUpdate,Resolved,Critical,2025-05-27,Operations,N
+REQ-00259,CUST-00246,ServiceIssue,Resolved,Critical,2025-03-06,Finance Data Stewardship,N
+REQ-00260,CUST-00195,AccessChange,Closed,High,2025-06-09,Operations,N
+REQ-00261,CUST-00013,ServiceIssue,Closed,Critical,2025-10-13,Customer Data Stewardship,Y
+REQ-00262,CUST-00293,AccessChange,Resolved,Medium,2025-02-13,Operations,N
+REQ-00263,CUST-00023,AccessChange,Resolved,Medium,2025-07-21,Finance Data Stewardship,Y
+REQ-00264,CUST-00403,Complaint,Escalated,High,2025-10-04,Privacy Office,N
+REQ-00265,CUST-00139,ConsentUpdate,Closed,Low,2025-09-16,Finance Data Stewardship,Y
+REQ-00266,CUST-00115,ServiceIssue,Escalated,Critical,2025-06-13,Privacy Office,N
+REQ-00267,CUST-00096,DataCorrection,Closed,Low,2025-03-28,Customer Data Stewardship,Y
+REQ-00268,CUST-00103,ConsentUpdate,Resolved,Medium,2025-01-08,Privacy Office,N
+REQ-00269,CUST-00001,DataCorrection,Closed,Low,2025-02-01,Customer Data Stewardship,Y
+REQ-00270,CUST-00281,ServiceIssue,Resolved,High,2025-07-26,Operations,Y
+REQ-00271,CUST-00304,AccessChange,Resolved,Low,2025-09-22,Customer Data Stewardship,Y
+REQ-00272,CUST-00130,AccessChange,Resolved,Low,2025-01-12,Customer Data Stewardship,N
+REQ-00273,CUST-00291,DataCorrection,Closed,Medium,2025-09-11,Finance Data Stewardship,N
+REQ-00274,CUST-00380,ServiceIssue,Resolved,Critical,2025-01-23,Operations,Y
+REQ-00275,CUST-00278,Complaint,InProgress,Low,2025-10-08,Operations,N
+REQ-00276,CUST-00133,ConsentUpdate,InProgress,Low,2025-01-12,Privacy Office,Y
+REQ-00277,CUST-00128,ConsentUpdate,Open,Low,2025-05-06,Operations,Y
+REQ-00278,CUST-00476,AccessChange,Resolved,Low,2025-06-12,Customer Data Stewardship,N
+REQ-00279,CUST-00356,Complaint,InProgress,Medium,2025-10-21,Privacy Office,Y
+REQ-00280,CUST-00499,AccessChange,InProgress,High,2025-01-07,Customer Data Stewardship,N
+REQ-00281,CUST-00105,Complaint,Closed,High,2025-07-31,Operations,Y
+REQ-00282,CUST-00229,Complaint,Resolved,High,2025-05-26,Privacy Office,N
+REQ-00283,CUST-00222,ConsentUpdate,Open,Low,2025-02-18,Customer Data Stewardship,Y
+REQ-00284,CUST-00137,AccessChange,Closed,Low,2025-09-17,Finance Data Stewardship,Y
+REQ-00285,CUST-00335,DataCorrection,Resolved,High,2025-01-01,Finance Data Stewardship,N
+REQ-00286,CUST-00073,AccessChange,Resolved,Low,2025-09-12,Privacy Office,N
+REQ-00287,CUST-00464,DataCorrection,Resolved,High,2025-04-09,Operations,N
+REQ-00288,CUST-00082,DataCorrection,InProgress,Critical,2025-01-09,Customer Data Stewardship,N
+REQ-00289,CUST-00045,DataCorrection,Resolved,Medium,2025-10-10,Privacy Office,Y
+REQ-00290,CUST-00282,AccessChange,Resolved,Low,2025-04-01,Privacy Office,N
+REQ-00291,CUST-00290,AccessChange,InProgress,Critical,2025-02-28,Customer Data Stewardship,Y
+REQ-00292,CUST-00238,ServiceIssue,InProgress,Low,2025-05-16,Operations,N
+REQ-00293,CUST-00013,AccessChange,Open,Medium,2025-09-25,Finance Data Stewardship,N
+REQ-00294,CUST-00045,AccessChange,Open,Medium,2025-04-13,Finance Data Stewardship,N
+REQ-00295,CUST-00036,Complaint,Open,Low,2025-05-16,Privacy Office,Y
+REQ-00296,CUST-00255,ConsentUpdate,Resolved,High,2025-04-25,Privacy Office,N
+REQ-00297,CUST-00196,AccessChange,Escalated,High,2025-04-01,Finance Data Stewardship,N
+REQ-00298,CUST-00215,DataCorrection,Closed,High,2025-07-16,Customer Data Stewardship,Y
+REQ-00299,CUST-00319,AccessChange,InProgress,Low,2025-07-07,Operations,Y
+REQ-00300,CUST-00494,Complaint,Resolved,Medium,2025-05-13,Finance Data Stewardship,N
+REQ-00301,CUST-00286,ConsentUpdate,Open,Critical,2025-10-01,Finance Data Stewardship,Y
+REQ-00302,CUST-00482,Complaint,Closed,Medium,2025-08-23,Finance Data Stewardship,N
+REQ-00303,CUST-00232,AccessChange,Resolved,Critical,2025-07-18,Privacy Office,N
+REQ-00304,CUST-00488,DataCorrection,Closed,High,2025-02-09,Operations,N
+REQ-00305,CUST-00437,ServiceIssue,Resolved,High,2025-05-31,Operations,N
+REQ-00306,CUST-00425,AccessChange,Resolved,Low,2025-04-17,Privacy Office,Y
+REQ-00307,CUST-00019,ConsentUpdate,Escalated,Low,2025-09-19,Privacy Office,N
+REQ-00308,CUST-00155,DataCorrection,Open,High,2025-05-20,Finance Data Stewardship,N
+REQ-00309,CUST-00028,Complaint,Closed,Critical,2025-10-08,Finance Data Stewardship,Y
+REQ-00310,CUST-00078,AccessChange,InProgress,Critical,2025-05-10,Privacy Office,Y
+REQ-00311,CUST-00183,Complaint,Resolved,Medium,2025-01-09,Operations,N
+REQ-00312,CUST-00411,Complaint,Resolved,Low,2025-03-05,Customer Data Stewardship,N
+REQ-00313,CUST-00397,DataCorrection,Resolved,Low,2025-09-29,Finance Data Stewardship,N
+REQ-00314,CUST-00128,AccessChange,Closed,Critical,2025-04-30,Privacy Office,Y
+REQ-00315,CUST-00173,ServiceIssue,Closed,Medium,2025-02-03,Privacy Office,N
+REQ-00316,CUST-00275,AccessChange,Escalated,Critical,2025-05-13,Customer Data Stewardship,N
+REQ-00317,CUST-00434,AccessChange,Closed,Low,2025-04-04,Customer Data Stewardship,Y
+REQ-00318,CUST-00418,Complaint,InProgress,High,2025-02-12,Finance Data Stewardship,Y
+REQ-00319,CUST-00442,AccessChange,Open,Critical,2025-01-27,Privacy Office,N
+REQ-00320,CUST-00003,DataCorrection,Resolved,Low,2025-09-16,Operations,Y
+REQ-00321,CUST-00030,DataCorrection,InProgress,Medium,2025-02-23,Operations,Y
+REQ-00322,CUST-00042,AccessChange,Closed,Low,2025-01-07,Finance Data Stewardship,N
+REQ-00323,CUST-00471,ConsentUpdate,Closed,Medium,2025-02-24,Operations,Y
+REQ-00324,CUST-00302,ConsentUpdate,Closed,Critical,2025-01-24,Customer Data Stewardship,N
+REQ-00325,CUST-00453,DataCorrection,Closed,High,2025-01-27,Privacy Office,Y
+REQ-00326,CUST-00298,Complaint,Closed,Critical,2025-09-26,Privacy Office,N
+REQ-00327,CUST-00472,AccessChange,Resolved,Low,2025-04-16,Operations,N
+REQ-00328,CUST-00115,Complaint,Resolved,Low,2025-01-12,Operations,Y
+REQ-00329,CUST-00286,ServiceIssue,Resolved,Critical,2025-09-25,Customer Data Stewardship,N
+REQ-00330,CUST-00071,ConsentUpdate,Resolved,Low,2025-04-27,Operations,Y
+REQ-00331,CUST-00485,ConsentUpdate,Open,Low,2025-10-10,Customer Data Stewardship,N
+REQ-00332,CUST-00500,DataCorrection,Open,Medium,2025-07-16,Privacy Office,N
+REQ-00333,CUST-00252,AccessChange,Resolved,Critical,2025-06-23,Finance Data Stewardship,Y
+REQ-00334,CUST-00230,ConsentUpdate,Resolved,Low,2025-01-04,Finance Data Stewardship,N
+REQ-00335,CUST-00281,AccessChange,Resolved,High,2025-06-30,Operations,Y
+REQ-00336,CUST-00008,DataCorrection,Resolved,High,2025-04-10,Finance Data Stewardship,Y
+REQ-00337,CUST-00449,ConsentUpdate,Escalated,Medium,2025-03-04,Operations,Y
+REQ-00338,CUST-00405,ConsentUpdate,Resolved,Critical,2025-10-10,Privacy Office,N
+REQ-00339,CUST-00133,ConsentUpdate,Resolved,Low,2025-07-19,Operations,N
+REQ-00340,CUST-00034,ConsentUpdate,Resolved,Low,2025-05-06,Privacy Office,Y
+REQ-00341,CUST-00046,Complaint,Open,Low,2025-07-28,Privacy Office,Y
+REQ-00342,CUST-00199,AccessChange,Open,Low,2025-04-22,Finance Data Stewardship,N
+REQ-00343,CUST-00024,ServiceIssue,Closed,Medium,2025-05-25,Finance Data Stewardship,Y
+REQ-00344,CUST-00318,ServiceIssue,Closed,Medium,2025-05-28,Privacy Office,Y
+REQ-00345,CUST-00113,AccessChange,Open,Low,2025-08-06,Customer Data Stewardship,Y
+REQ-00346,CUST-00162,DataCorrection,Open,Low,2025-07-08,Customer Data Stewardship,N
+REQ-00347,CUST-00244,Complaint,Closed,Critical,2025-05-29,Operations,Y
+REQ-00348,CUST-00119,ServiceIssue,Closed,Medium,2025-06-08,Customer Data Stewardship,Y
+REQ-00349,CUST-00002,Complaint,Open,Low,2025-05-22,Operations,N
+REQ-00350,CUST-00133,DataCorrection,Resolved,Critical,2025-03-04,Privacy Office,N

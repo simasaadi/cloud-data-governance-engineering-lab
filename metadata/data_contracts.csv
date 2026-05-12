@@ -1,0 +1,4 @@
+contract_id,asset_name,required_fields,primary_key,expected_freshness,quality_rules,contract_owner
+CONTRACT-CUSTOMER-001,customers,"customer_id,email,province,risk_segment",customer_id,Daily,customer_id unique; email not null; province approved; risk_segment approved,Customer Data Steward
+CONTRACT-ACCOUNT-001,accounts,"account_id,customer_id,account_status,current_balance",account_id,Daily,customer_id must exist; account_status approved; balance non-negative,Account Data Steward
+CONTRACT-TRANSACTION-001,transactions,"transaction_id,account_id,transaction_type,transaction_amount",transaction_id,Daily,account_id must exist; amount positive; transaction_type approved,Transaction Data Steward

@@ -1,0 +1,7 @@
+source_asset,source_layer,target_asset,target_layer,transformation
+data/raw/customers.csv,raw,bronze.customers,bronze,Raw CSV ingestion
+bronze.customers,bronze,silver.customers,silver,"Deduplicate customer_id, remove missing email, validate province and risk segment"
+bronze.accounts,bronze,silver.accounts,silver,"Validate customer_id relationship, status values, and non-negative balances"
+bronze.transactions,bronze,silver.transactions,silver,"Validate account_id relationship, transaction amount, and approved transaction type"
+silver.customers + silver.accounts + silver.transactions + silver.service_requests,silver,gold.customer_360,gold,Customer-level governed analytical mart
+gold.customer_360,gold,gold.governance_risk_summary,gold,Aggregated governance risk summary by province and risk segment

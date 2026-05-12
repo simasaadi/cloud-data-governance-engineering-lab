@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local database build outputs
+*.duckdb
+*.duckdb.wal
+
+# Streamlit local config
+.streamlit/

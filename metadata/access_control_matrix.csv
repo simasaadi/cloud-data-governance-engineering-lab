@@ -1,0 +1,6 @@
+role,allowed_layers,allowed_classifications,pii_access,approval_required,approval_owner,typical_use_case
+Executive Viewer,gold,Internal,N,Y,Chief Data Office,Executive governance reporting
+Data Steward,"silver,gold","Internal,Confidential",Y,Y,Data Owner,"Quality review, issue triage, definition management"
+Data Engineer,"bronze,silver,gold","Internal,Confidential,Restricted",Y,Y,Data Platform Lead,Pipeline maintenance and controlled troubleshooting
+BI Analyst,gold,"Internal,Confidential",Limited,Y,Analytics Product Owner,Dashboard development and governed analysis
+External Auditor,evidence_exports,Internal,N,Y,Chief Data Office and Privacy Office,Audit evidence review

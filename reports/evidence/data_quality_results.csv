@@ -1,0 +1,13 @@
+run_timestamp,rule_id,layer,table_name,quality_dimension,rule_description,failed_records,total_records,status
+2026-05-12T18:20:22,BRZ-001,bronze,customers,Completeness,Raw customer file must contain records.,0,500,PASS
+2026-05-12T18:20:22,CUS-001,bronze,customers,Uniqueness,Customer ID must be unique.,1,500,FAIL
+2026-05-12T18:20:22,CUS-002,bronze,customers,Completeness,Customer email must not be missing.,1,500,FAIL
+2026-05-12T18:20:22,CUS-003,bronze,customers,Validity,Province must use an approved Canadian province code in scope.,12,500,FAIL
+2026-05-12T18:20:22,CUS-004,bronze,customers,Validity,"Risk segment must be Low, Medium, or High.",1,500,FAIL
+2026-05-12T18:20:22,ACC-001,bronze,accounts,Referential integrity,Account customer_id must exist in the validated customer table.,12,650,FAIL
+2026-05-12T18:20:22,ACC-002,bronze,accounts,Validity,Current balance must not be negative.,26,650,FAIL
+2026-05-12T18:20:22,TXN-001,bronze,transactions,Referential integrity,Transaction account_id must exist in the validated account table.,184,3000,FAIL
+2026-05-12T18:20:22,TXN-002,bronze,transactions,Completeness,Transaction amount must not be missing.,1,3000,FAIL
+2026-05-12T18:20:22,TXN-003,bronze,transactions,Validity,Transaction type must use an approved value.,1,3000,FAIL
+2026-05-12T18:20:22,REQ-001,bronze,service_requests,Referential integrity,Service request customer_id must exist in the validated customer table.,11,350,FAIL
+2026-05-12T18:20:22,REQ-002,bronze,service_requests,Validity,Request priority must use an approved value.,1,350,FAIL

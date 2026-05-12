@@ -1,0 +1,48 @@
+name: Build Governance Lab
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-governance-lab:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Validate Python files
+        run: |
+          python -m py_compile src/generate_synthetic_data.py
+          python -m py_compile src/create_governance_metadata.py
+          python -m py_compile src/build_pipeline.py
+          python -m py_compile app/streamlit_app.py
+
+      - name: Generate synthetic data
+        run: python src/generate_synthetic_data.py
+
+      - name: Build governance metadata
+        run: python src/create_governance_metadata.py
+
+      - name: Build bronze silver gold pipeline
+        run: python src/build_pipeline.py
+
+      - name: Confirm evidence outputs exist
+        run: |
+          test -f reports/evidence/data_quality_results.csv
+          test -f reports/evidence/pipeline_audit_evidence.md
+          test -f data/processed/gold_customer_360.csv
+          test -f data/processed/gold_governance_risk_summary.csv

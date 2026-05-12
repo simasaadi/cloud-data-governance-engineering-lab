@@ -1,0 +1,6 @@
+term,definition,business_domain,approved_owner,critical_data_element
+Customer,A person or organization receiving a product or service.,Customer,Customer Data Steward,Y
+Risk Segment,"Business-assigned customer risk grouping: Low, Medium, or High.",Risk,Risk Data Steward,Y
+Current Balance,Latest available account balance after source-system processing.,Account,Account Data Steward,Y
+Sensitive Request,"A service request that contains confidential, personal, privacy-relevant, or restricted information.",Service Management,Privacy Office,Y
+Governance Risk Summary,"Aggregated view of quality, risk, stewardship, and access-control indicators.",Governance Risk,Chief Data Office,Y

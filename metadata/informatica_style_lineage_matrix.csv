@@ -1,0 +1,10 @@
+﻿source_asset,source_field,transformation,target_asset,target_field,control
+bronze_customers,customer_id,trim and cast to string,silver_customers,customer_id,required and unique key check
+bronze_customers,email,lowercase trim and validate pattern,silver_customers,email,email validity check
+bronze_customers,province,uppercase and standardize code,silver_customers,province,controlled value check
+bronze_transactions,transaction_id,trim and cast to string,silver_transactions,transaction_id,required and unique key check
+bronze_transactions,customer_id,lookup against customer reference,silver_transactions,customer_id,referential integrity check
+bronze_transactions,amount,cast to decimal and validate non-negative,silver_transactions,transaction_amount,amount validity check
+bronze_transactions,transaction_date,cast to date and validate not future dated,silver_transactions,transaction_date,date validity check
+silver_transactions,transaction_amount,aggregate by customer,gold_customer_activity,total_transaction_amount,reconciliation check
+silver_transactions,transaction_id,count transactions by customer,gold_customer_activity,transaction_count,row count reconciliation

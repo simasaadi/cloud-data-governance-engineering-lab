@@ -200,3 +200,19 @@ Planned next improvements:
 - richer lineage visualization
 - optional dbt-style model layer
 - optional OpenMetadata or DataHub integration
+
+## Informatica-Style ETL Skills Layer
+
+This repo includes an Informatica-style ETL documentation layer to show transferable Informatica analyst skills without claiming direct access to the proprietary Informatica platform.
+
+Included artifacts:
+
+- `docs/informatica-style-etl/README.md`
+- `docs/informatica-style-etl/source_to_target_mapping.md`
+- `docs/informatica-style-etl/etl_mapping_design.md`
+- `docs/informatica-style-etl/data_quality_validation_matrix.md`
+- `metadata/informatica_style_lineage_matrix.csv`
+- `dq_rules/informatica_style_dq_rules.yml`
+- `sql/informatica_style_validation_queries.sql`
+
+This section demonstrates source-to-target mapping, ETL transformation logic, lookup validation, router-style exception handling, SQL reconciliation, metadata documentation, lineage, and data quality rules.
